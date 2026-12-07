@@ -1,0 +1,204 @@
+{
+ "star_sensitivity": {
+  "stars_ge_0": {
+   "canonical": {
+    "P_LP": 86605,
+    "B_LB": 562,
+    "VUS": 15445,
+    "pi": 0.9936,
+    "vus_share": 0.1505
+   },
+   "proximal": {
+    "P_LP": 5877,
+    "B_LB": 247548,
+    "VUS": 85228,
+    "pi": 0.0232,
+    "vus_share": 0.2517
+   },
+   "deep_intronic": {
+    "P_LP": 2552,
+    "B_LB": 627218,
+    "VUS": 33694,
+    "pi": 0.0041,
+    "vus_share": 0.0508
+   },
+   "ALL": {
+    "P_LP": 95034,
+    "B_LB": 875328,
+    "VUS": 134367,
+    "pi": 0.0979
+   }
+  },
+  "stars_ge_1": {
+   "canonical": {
+    "P_LP": 1491,
+    "B_LB": 2,
+    "VUS": 94,
+    "pi": 0.9987,
+    "vus_share": 0.0592
+   },
+   "proximal": {
+    "P_LP": 403,
+    "B_LB": 424,
+    "VUS": 286,
+    "pi": 0.4873,
+    "vus_share": 0.257
+   },
+   "deep_intronic": {
+    "P_LP": 96,
+    "B_LB": 2250,
+    "VUS": 104,
+    "pi": 0.0409,
+    "vus_share": 0.0424
+   },
+   "ALL": {
+    "P_LP": 1990,
+    "B_LB": 2676,
+    "VUS": 484,
+    "pi": 0.4265
+   }
+  },
+  "stars_ge_2": {
+   "canonical": {
+    "P_LP": 1491,
+    "B_LB": 2,
+    "VUS": 94,
+    "pi": 0.9987,
+    "vus_share": 0.0592
+   },
+   "proximal": {
+    "P_LP": 403,
+    "B_LB": 424,
+    "VUS": 286,
+    "pi": 0.4873,
+    "vus_share": 0.257
+   },
+   "deep_intronic": {
+    "P_LP": 96,
+    "B_LB": 2250,
+    "VUS": 104,
+    "pi": 0.0409,
+    "vus_share": 0.0424
+   },
+   "ALL": {
+    "P_LP": 1990,
+    "B_LB": 2676,
+    "VUS": 484,
+    "pi": 0.4265
+   }
+  },
+  "stars_ge_3": {
+   "canonical": {
+    "P_LP": 1491,
+    "B_LB": 2,
+    "VUS": 94,
+    "pi": 0.9987,
+    "vus_share": 0.0592
+   },
+   "proximal": {
+    "P_LP": 403,
+    "B_LB": 424,
+    "VUS": 286,
+    "pi": 0.4873,
+    "vus_share": 0.257
+   },
+   "deep_intronic": {
+    "P_LP": 96,
+    "B_LB": 2250,
+    "VUS": 104,
+    "pi": 0.0409,
+    "vus_share": 0.0424
+   },
+   "ALL": {
+    "P_LP": 1990,
+    "B_LB": 2676,
+    "VUS": 484,
+    "pi": 0.4265
+   }
+  }
+ },
+ "dirichlet_ci": {
+  "canonical": {
+   "pi_ci": [
+    0.993,
+    0.9941
+   ],
+   "vus_ci": [
+    0.1483,
+    0.1527
+   ]
+  },
+  "proximal": {
+   "pi_ci": [
+    0.0226,
+    0.0238
+   ],
+   "vus_ci": [
+    0.2502,
+    0.2531
+   ]
+  },
+  "deep_intronic": {
+   "pi_ci": [
+    0.0039,
+    0.0042
+   ],
+   "vus_ci": [
+    0.0503,
+    0.0513
+   ]
+  }
+ },
+ "canonical_share_of_pathogenic": {
+  "value": 0.9113,
+  "ci95": [
+   0.9095,
+   0.9131
+  ],
+  "n_path": 95034
+ },
+ "B1_ppv_ci": {
+  "canonical": {
+   "point_full": 0.94,
+   "boot": {
+    "ci95": [
+     0.834,
+     0.854
+    ],
+    "boot_median": 0.845,
+    "subsample_n": 100000,
+    "reps": 120
+   }
+  },
+  "proximal": {
+   "point_full": 0.065,
+   "boot": {
+    "ci95": [
+     0.046,
+     0.058
+    ],
+    "boot_median": 0.051,
+    "subsample_n": 100000,
+    "reps": 120
+   }
+  },
+  "deep_intronic": {
+   "point_full": 0.004,
+   "boot": {
+    "ci95": [
+     0.002,
+     0.005
+    ],
+    "boot_median": 0.004,
+    "subsample_n": 100000,
+    "reps": 120
+   }
+  }
+ },
+ "method": {
+  "proportions": "Dirichlet 贝叶斯自助（α=count+0.5, 20000 次）",
+  "roc_ppv": "子采样自助（n≤20000, 200 次）",
+  "labels": "ClinVar 胚系单一分类，SNV，HGVS c. 偏移分类"
+ },
+ "evidence_tier": "numerically_reproduced（计数与 CI 全部本审计自算）"
+}

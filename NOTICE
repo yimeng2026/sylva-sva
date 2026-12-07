@@ -1,0 +1,7 @@
+This audit redistributes NO model weights.
+Referenced works / terms:
+- GENCODE v44 basic annotation (CC-BY 4.0)
+- ClinVar, NCBI (public)
+- YStrauch/CI-SpliceAI__Comparison — variant-level predictions, CC-BY 4.0 (attribution required)
+- SpliceAI (Jinnius et al., Nat Genet 2021): code open, weights & precomputed scores non-commercial only — not used/not redistributed
+- SQUIRLS / MMSplice / MaxEntScan: cited under respective terms

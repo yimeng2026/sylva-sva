@@ -28,3 +28,7 @@ Apache-2.0（本审计代码/文档）；第三方按各自条款署名；Splice
 
 
 | #4 | 深度内含子 curated 集：DL vs 位置基线 | SpliceAI 0.961 vs B1 0.602（Δ+0.359, p=0.001）；GERP/phyloP/SiPhy/DANN/CAPICE/SPiP 无增益，phastCons 显著劣于基线 | numerically_reproduced |
+
+## 发布
+
+本报告已存档于 Zenodo：concept DOI **10.5281/zenodo.24940147**（version 10.5281/zenodo.24940148），页面 https://zenodo.org/records/24940148（Report, CC-BY-4.0, 2026-12-07）。

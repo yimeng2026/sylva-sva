@@ -1,0 +1,421 @@
+{
+ "n_total": 1316,
+ "class_counts": {
+  "canonical": 290,
+  "proximal": 254,
+  "deep_intronic": 148,
+  "exonic_or_other": 624
+ },
+ "ALL": {
+  "SpliceAI": {
+   "n": 1306,
+   "auc": 0.9637,
+   "ppv": {
+    "tpr": 0.843,
+    "fpr": 0.051,
+    "ppv": 0.947,
+    "nrr": 1.1,
+    "prevalence": 0.518
+   }
+  },
+  "CI-SpliceAI": {
+   "n": 1316,
+   "auc": 0.9675,
+   "ppv": {
+    "tpr": 0.887,
+    "fpr": 0.05,
+    "ppv": 0.95,
+    "nrr": 1.1,
+    "prevalence": 0.518
+   }
+  },
+  "SQUIRLS": {
+   "n": 1316,
+   "auc": 0.9117,
+   "ppv": {
+    "tpr": 0.686,
+    "fpr": 0.05,
+    "ppv": 0.936,
+    "nrr": 1.1,
+    "prevalence": 0.518
+   }
+  },
+  "MMSplice_Path": {
+   "n": 1308,
+   "auc": 0.932,
+   "ppv": {
+    "tpr": 0.77,
+    "fpr": 0.051,
+    "ppv": 0.942,
+    "nrr": 1.1,
+    "prevalence": 0.519
+   }
+  },
+  "MES_VEP": {
+   "n": 763,
+   "auc": 0.9227,
+   "ppv": {
+    "tpr": 0.65,
+    "fpr": 0.051,
+    "ppv": 0.977,
+    "nrr": 1.0,
+    "prevalence": 0.768
+   }
+  },
+  "MES_Sliding": {
+   "n": 1316,
+   "auc": 0.5297,
+   "ppv": {
+    "tpr": 0.07,
+    "fpr": 0.05,
+    "ppv": 0.6,
+    "nrr": 1.7,
+    "prevalence": 0.518
+   }
+  },
+  "B1_position": {
+   "n": 692,
+   "auc": 0.8922,
+   "ppv": {
+    "tpr": 0.631,
+    "fpr": 0.053,
+    "ppv": 0.965,
+    "nrr": 1.0,
+    "prevalence": 0.701
+   }
+  }
+ },
+ "EXCL_canonical": {
+  "SpliceAI": {
+   "n": 1016,
+   "auc": 0.9477,
+   "ppv": {
+    "tpr": 0.756,
+    "fpr": 0.051,
+    "ppv": 0.902,
+    "nrr": 1.1,
+    "prevalence": 0.384
+   }
+  },
+  "CI-SpliceAI": {
+   "n": 1026,
+   "auc": 0.9511,
+   "ppv": {
+    "tpr": 0.813,
+    "fpr": 0.051,
+    "ppv": 0.91,
+    "nrr": 1.1,
+    "prevalence": 0.386
+   }
+  },
+  "SQUIRLS": {
+   "n": 1026,
+   "auc": 0.8874,
+   "ppv": {
+    "tpr": 0.614,
+    "fpr": 0.051,
+    "ppv": 0.884,
+    "nrr": 1.1,
+    "prevalence": 0.386
+   }
+  },
+  "MMSplice_Path": {
+   "n": 1018,
+   "auc": 0.899,
+   "ppv": {
+    "tpr": 0.69,
+    "fpr": 0.051,
+    "ppv": 0.894,
+    "nrr": 1.1,
+    "prevalence": 0.386
+   }
+  },
+  "MES_VEP": {
+   "n": 474,
+   "auc": 0.8822,
+   "ppv": {
+    "tpr": 0.561,
+    "fpr": 0.052,
+    "ppv": 0.949,
+    "nrr": 1.1,
+    "prevalence": 0.635
+   }
+  },
+  "MES_Sliding": {
+   "n": 1026,
+   "auc": 0.523,
+   "ppv": {
+    "tpr": 0.121,
+    "fpr": 0.051,
+    "ppv": 0.6,
+    "nrr": 1.7,
+    "prevalence": 0.386
+   }
+  },
+  "B1_position": {
+   "n": 402,
+   "auc": 0.7679,
+   "ppv": {
+    "tpr": 0.231,
+    "fpr": 0.054,
+    "ppv": 0.807,
+    "nrr": 1.2,
+    "prevalence": 0.495
+   }
+  }
+ },
+ "canonical": {
+  "SpliceAI": {
+   "n": 290,
+   "auc": 0.7544,
+   "ppv": {
+    "tpr": 0.549,
+    "fpr": 0.25,
+    "ppv": 0.994,
+    "nrr": 1.0,
+    "prevalence": 0.986
+   }
+  },
+  "CI-SpliceAI": {
+   "n": 290,
+   "auc": 0.8059,
+   "ppv": {
+    "tpr": 0.626,
+    "fpr": 0.25,
+    "ppv": 0.994,
+    "nrr": 1.0,
+    "prevalence": 0.986
+   }
+  },
+  "SQUIRLS": {
+   "n": 290,
+   "auc": 0.3584,
+   "ppv": {
+    "tpr": 0.105,
+    "fpr": 0.25,
+    "ppv": 0.968,
+    "nrr": 1.0,
+    "prevalence": 0.986
+   }
+  },
+  "MMSplice_Path": {
+   "n": 290,
+   "auc": 0.6801,
+   "ppv": {
+    "tpr": 0.126,
+    "fpr": 0.25,
+    "ppv": 0.973,
+    "nrr": 1.0,
+    "prevalence": 0.986
+   }
+  },
+  "MES_VEP": {
+   "n": 289,
+   "auc": 0.4154,
+   "ppv": {
+    "tpr": 0.063,
+    "fpr": 0.25,
+    "ppv": 0.947,
+    "nrr": 1.1,
+    "prevalence": 0.986
+   }
+  },
+  "MES_Sliding": {
+   "n": 290,
+   "auc": 0.6154,
+   "ppv": {
+    "tpr": 0.416,
+    "fpr": 0.25,
+    "ppv": 0.992,
+    "nrr": 1.0,
+    "prevalence": 0.986
+   }
+  },
+  "B1_position": {
+   "n": 290,
+   "auc": 0.4344,
+   "ppv": {
+    "tpr": 0.052,
+    "fpr": 0.25,
+    "ppv": 0.938,
+    "nrr": 1.1,
+    "prevalence": 0.986
+   }
+  }
+ },
+ "proximal": {
+  "SpliceAI": {
+   "n": 252,
+   "auc": 0.9315,
+   "ppv": {
+    "tpr": 0.703,
+    "fpr": 0.057,
+    "ppv": 0.959,
+    "nrr": 1.0,
+    "prevalence": 0.655
+   }
+  },
+  "CI-SpliceAI": {
+   "n": 254,
+   "auc": 0.922,
+   "ppv": {
+    "tpr": 0.602,
+    "fpr": 0.057,
+    "ppv": 0.952,
+    "nrr": 1.0,
+    "prevalence": 0.654
+   }
+  },
+  "SQUIRLS": {
+   "n": 254,
+   "auc": 0.8235,
+   "ppv": {
+    "tpr": 0.361,
+    "fpr": 0.057,
+    "ppv": 0.923,
+    "nrr": 1.1,
+    "prevalence": 0.654
+   }
+  },
+  "MMSplice_Path": {
+   "n": 254,
+   "auc": 0.9057,
+   "ppv": {
+    "tpr": 0.645,
+    "fpr": 0.057,
+    "ppv": 0.955,
+    "nrr": 1.0,
+    "prevalence": 0.654
+   }
+  },
+  "MES_VEP": {
+   "n": 238,
+   "auc": 0.908,
+   "ppv": {
+    "tpr": 0.65,
+    "fpr": 0.053,
+    "ppv": 0.964,
+    "nrr": 1.0,
+    "prevalence": 0.685
+   }
+  },
+  "MES_Sliding": {
+   "n": 254,
+   "auc": 0.5067,
+   "ppv": {
+    "tpr": 0.006,
+    "fpr": 0.057,
+    "ppv": 0.167,
+    "nrr": 6.0,
+    "prevalence": 0.654
+   }
+  },
+  "B1_position": {
+   "n": 254,
+   "auc": 0.6624,
+   "ppv": {
+    "tpr": 0.108,
+    "fpr": 0.057,
+    "ppv": 0.783,
+    "nrr": 1.3,
+    "prevalence": 0.654
+   }
+  }
+ },
+ "deep_intronic": {
+  "SpliceAI": {
+   "n": 148,
+   "auc": 0.9447,
+   "ppv": {
+    "tpr": 0.758,
+    "fpr": 0.052,
+    "ppv": 0.806,
+    "nrr": 1.2,
+    "prevalence": 0.223
+   }
+  },
+  "CI-SpliceAI": {
+   "n": 148,
+   "auc": 0.9733,
+   "ppv": {
+    "tpr": 0.879,
+    "fpr": 0.052,
+    "ppv": 0.829,
+    "nrr": 1.2,
+    "prevalence": 0.223
+   }
+  },
+  "SQUIRLS": {
+   "n": 148,
+   "auc": 0.8946,
+   "ppv": {
+    "tpr": 0.788,
+    "fpr": 0.052,
+    "ppv": 0.812,
+    "nrr": 1.2,
+    "prevalence": 0.223
+   }
+  },
+  "MMSplice_Path": {
+   "n": 140,
+   "auc": 0.8612,
+   "ppv": {
+    "tpr": 0.633,
+    "fpr": 0.055,
+    "ppv": 0.76,
+    "nrr": 1.3,
+    "prevalence": 0.214
+   }
+  },
+  "MES_VEP": {
+   "n": 56,
+   "auc": 0.9222,
+   "ppv": {
+    "tpr": 0.6,
+    "fpr": 0.056,
+    "ppv": 0.857,
+    "nrr": 1.2,
+    "prevalence": 0.357
+   }
+  },
+  "MES_Sliding": {
+   "n": 148,
+   "auc": 0.5596,
+   "ppv": {
+    "tpr": 0.061,
+    "fpr": 0.052,
+    "ppv": 0.25,
+    "nrr": 4.0,
+    "prevalence": 0.223
+   }
+  },
+  "B1_position": {
+   "n": 148,
+   "auc": 0.5938,
+   "ppv": {
+    "tpr": 0.061,
+    "fpr": 0.052,
+    "ppv": 0.25,
+    "nrr": 4.0,
+    "prevalence": 0.223
+   }
+  }
+ },
+ "diff_SpliceAI_minus_B1_noncanonical": [
+  0.1822,
+  [
+   0.1361,
+   0.2293
+  ],
+  0.001
+ ],
+ "diff_CISpliceAI_minus_B1_noncanonical": [
+  0.1812,
+  [
+   0.1331,
+   0.2286
+  ],
+  0.001
+ ],
+ "n_noncanonical_pairs": 400
+}

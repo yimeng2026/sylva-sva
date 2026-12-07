@@ -1,0 +1,95 @@
+{
+ "n_splice_chroms": 24,
+ "n_variants": 1104528,
+ "label_stats": {
+  "B_LB": 875178,
+  "P_LP": 95004,
+  "VUS": 134346
+ },
+ "results": [
+  {
+   "class": "canonical",
+   "n": 102581,
+   "n_P_LP": 86584,
+   "n_B_LB": 562,
+   "n_VUS": 15435,
+   "vus_share": 0.15,
+   "pi_classified": 0.994,
+   "trivial_auc_distance": 0.502,
+   "null_auc_p95": 0.504,
+   "beats_null": false,
+   "ppv_at_fpr5_by_distance": {
+    "tpr": 0.102,
+    "fpr": 0.05,
+    "ppv": 0.917,
+    "nrr": 1.1,
+    "prevalence": 0.844,
+    "flagged": 9642
+   },
+   "kill": "OK"
+  },
+  {
+   "class": "proximal",
+   "n": 338601,
+   "n_P_LP": 5872,
+   "n_B_LB": 247506,
+   "n_VUS": 85223,
+   "vus_share": 0.252,
+   "pi_classified": 0.023,
+   "trivial_auc_distance": 0.563,
+   "null_auc_p95": 0.507,
+   "beats_null": true,
+   "ppv_at_fpr5_by_distance": {
+    "tpr": 0.15,
+    "fpr": 0.05,
+    "ppv": 0.05,
+    "nrr": 19.9,
+    "prevalence": 0.017,
+    "flagged": 17517
+   },
+   "kill": "OK"
+  },
+  {
+   "class": "deep_intronic",
+   "n": 663346,
+   "n_P_LP": 2548,
+   "n_B_LB": 627110,
+   "n_VUS": 33688,
+   "vus_share": 0.051,
+   "pi_classified": 0.004,
+   "trivial_auc_distance": 0.451,
+   "null_auc_p95": 0.51,
+   "beats_null": false,
+   "ppv_at_fpr5_by_distance": {
+    "tpr": 0.082,
+    "fpr": 0.05,
+    "ppv": 0.006,
+    "nrr": 158.3,
+    "prevalence": 0.004,
+    "flagged": 33250
+   },
+   "kill": "OK"
+  },
+  {
+   "class": "ALL_intronic",
+   "n": 1104528,
+   "n_P_LP": 95004,
+   "n_B_LB": 875178,
+   "n_VUS": 134346,
+   "pi_classified": 0.098,
+   "trivial_auc_distance": 0.627,
+   "ppv_at_fpr5_by_distance": {
+    "tpr": 0.483,
+    "fpr": 0.05,
+    "ppv": 0.476,
+    "nrr": 2.1,
+    "prevalence": 0.086,
+    "flagged": 96408
+   },
+   "pathogenic_share_in_canonical": 0.911,
+   "kill": "OK"
+  }
+ ],
+ "evidence_tier": "machine_checked→numerically_reproduced（基线与指标全部本脚本自算）",
+ "note": "经典二核苷酸的序列级 GT/AG 校验需参考基因组，此处以位置(±1,2)代理，已如实标注"
+}

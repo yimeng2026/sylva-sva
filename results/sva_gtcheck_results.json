@@ -1,0 +1,40 @@
+{
+ "n_canonical_candidates": 290,
+ "sampled": 150,
+ "checked": 150,
+ "fetch_fail": 0,
+ "agreement_rate": 0.9933,
+ "by_group": {
+  "+2": {
+   "exp": "GT",
+   "n": 27,
+   "match": 27
+  },
+  "+1": {
+   "exp": "GT",
+   "n": 66,
+   "match": 66
+  },
+  "-2": {
+   "exp": "AG",
+   "n": 28,
+   "match": 27
+  },
+  "-1": {
+   "exp": "AG",
+   "n": 29,
+   "match": 29
+  }
+ },
+ "mismatch_examples": [
+  [
+   "NM_000278.3:c.1202-2A>G",
+   "+",
+   "AG",
+   "AC"
+  ]
+ ],
+ "assembly": "GRCh37 (基准坐标)",
+ "method": "Ensembl REST GET /sequence/region，正向基因组窗口 POS-2..POS+2",
+ "evidence_tier": "numerically_reproduced（序列级由参考基因组直接读取）"
+}

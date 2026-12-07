@@ -25,3 +25,6 @@ GENCODE v44（527,765 剪接位点）· ClinVar variant_summary（1,104,528 内�
 经典二核苷酸以 HGVS 偏移 ±1–2 代理，序列级 GT/AG 校验待参考基因组；未运行模型推理，不声称复现模型输出。**不构成临床建议。**
 ## 合规
 Apache-2.0（本审计代码/文档）；第三方按各自条款署名；SpliceAI 权重/预计算分数限非商业——本审计不使用权重。
+
+
+| #4 | 深度内含子 curated 集：DL vs 位置基线 | SpliceAI 0.961 vs B1 0.602（Δ+0.359, p=0.001）；GERP/phyloP/SiPhy/DANN/CAPICE/SPiP 无增益，phastCons 显著劣于基线 | numerically_reproduced |

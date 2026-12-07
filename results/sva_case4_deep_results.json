@@ -1,0 +1,149 @@
+{
+ "n_path": 240,
+ "n_benign": 242,
+ "auc_table": [
+  {
+   "predictor": "PDIVAS",
+   "n": 455,
+   "auc": 0.9751
+  },
+  {
+   "predictor": "ConSpliceML",
+   "n": 450,
+   "auc": 0.9683
+  },
+  {
+   "predictor": "SpliceAI",
+   "n": 456,
+   "auc": 0.9609
+  },
+  {
+   "predictor": "CI-SpliceAI",
+   "n": 482,
+   "auc": 0.9355
+  },
+  {
+   "predictor": "SpliceAI_custom",
+   "n": 481,
+   "auc": 0.9227
+  },
+  {
+   "predictor": "AbSplice_DNA",
+   "n": 413,
+   "auc": 0.9119
+  },
+  {
+   "predictor": "SQUIRLS_SCORE",
+   "n": 482,
+   "auc": 0.8542
+  },
+  {
+   "predictor": "TraP",
+   "n": 456,
+   "auc": 0.7577
+  },
+  {
+   "predictor": "ConSplice",
+   "n": 476,
+   "auc": 0.6884
+  },
+  {
+   "predictor": "fathmmMKL",
+   "n": 456,
+   "auc": 0.6844
+  },
+  {
+   "predictor": "ReMM",
+   "n": 482,
+   "auc": 0.64
+  },
+  {
+   "predictor": "linsight_g",
+   "n": 478,
+   "auc": 0.6314
+  },
+  {
+   "predictor": "Eigen",
+   "n": 366,
+   "auc": 0.6296
+  },
+  {
+   "predictor": "phyloP",
+   "n": 479,
+   "auc": 0.6066
+  },
+  {
+   "predictor": "B1_position(-|offset|)",
+   "n": 482,
+   "auc": 0.6021
+  },
+  {
+   "predictor": "DANN",
+   "n": 456,
+   "auc": 0.5812
+  },
+  {
+   "predictor": "CAPICE",
+   "n": 456,
+   "auc": 0.5694
+  },
+  {
+   "predictor": "SiPhy",
+   "n": 375,
+   "auc": 0.5681
+  },
+  {
+   "predictor": "GERP",
+   "n": 482,
+   "auc": 0.565
+  },
+  {
+   "predictor": "phastCons",
+   "n": 479,
+   "auc": 0.5203
+  },
+  {
+   "predictor": "SPiP",
+   "n": 482,
+   "auc": 0.5122
+  },
+  {
+   "predictor": "dpsi_zscore",
+   "n": 95,
+   "auc": 0.4311
+  },
+  {
+   "predictor": "dpsi_max_tissue",
+   "n": 95,
+   "auc": 0.4308
+  },
+  {
+   "predictor": "mmsplice_deltaPSI",
+   "n": 95,
+   "auc": 0.4149
+  },
+  {
+   "predictor": "kipoisplice_4",
+   "n": 51,
+   "auc": 0.4087
+  },
+  {
+   "predictor": "gnomADg_AF_nwe",
+   "n": 276,
+   "auc": 0.1166
+  },
+  {
+   "predictor": "gnomADg_AF_nfe",
+   "n": 276,
+   "auc": 0.1066
+  },
+  {
+   "predictor": "gnomADg_AF",
+   "n": 276,
+   "auc": 0.004
+  }
+ ],
+ "B1_auc": 0.6021,
+ "evidence_tier": "numerically_reproduced（AUC/CI 由本审计自作者发布的变体级分数重算）",
+ "source": "Barbosa 补充材料 s005（pathogenic/benign VCF，含 35+ 预测器 INFO 分数）"
+}

@@ -34,3 +34,16 @@ Apache-2.0（本审计代码/文档）；第三方按各自条款署名；Splice
 本报告已存档于 Zenodo：concept DOI **10.5281/zenodo.24940147**（version 10.5281/zenodo.24940148），页面 https://zenodo.org/records/24940148（Report, CC-BY-4.0, 2026-12-07）。
 
 | #5 | SPiP 大基准 n=99,616（π=1.93%） | 位置基线 \|DistSS\| AUC 0.9712 > SpliceAI 0.9520（Δ−0.019）；分层后 DL 有真实增量；prob_RF 样本外无泄漏 | numerically_reproduced |
+
+## 🔗 关联项目（千界花园）
+
+| 项目 | 关系 |
+|---|---|
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 母工程 |
+| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式 |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+---
+
+**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
